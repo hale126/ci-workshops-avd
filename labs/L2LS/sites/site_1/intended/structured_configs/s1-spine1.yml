@@ -6,7 +6,9 @@ aaa_root:
 banners:
   motd: 'You shall not pass. Unless you are authorized. Then you shall pass.
 
-    EOF'
+    EOF
+
+    '
 config_end: true
 daemon_terminattr:
   cvaddrs:
@@ -118,6 +120,15 @@ local_users:
   sha512_password: $6$arista$LVYk8rPKSdOQDu6hVls9oD2rdVVH2vJhPlPyaSXoSX4zCVHaq5pBZQlJPMyFR6gYooBQJlY2K0akDlV/ck53a1
   ssh_key: ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCcKaD/mXuch8GukBKlLy9W+W/M0rxyBnlLaQLLHc0pTpBz8aZjdxl/oZ/zBPJ9URyfha00ukSAUgKHQPoAzGAcX0xx8gQkc60w68Rtguf3SOWhqWQqVCwrrq8X98waaCS/O6iE3Wv1eOZiCaVViSl0zgxKLvHbJPQV23NgqqgWBXKiBpnG/dB7lF73l0R7VtII9FC7BhGaDS2hHYM7pezmqwlvXH1AiBmT9ZsxVrMRitNT4qf/UEs5RnkBoDzpSh3efW8/g27DpwehwjwGUwlfAmGt0Uiihm8iwX7Lh4MD1dij0PvgqIio+E5juCmTOxGzk4tGq0jh7NjhQKvyDIu7
     arista@corning-workshop-11-4f65aac7-eos
+logging:
+  vrfs:
+  - name: default
+    source_interface: Management0
+    hosts:
+    - name: 10.200.0.108
+      protocol: udp
+    - name: 10.200.1.108
+      protocol: udp
 loopback_interfaces:
 - name: Loopback0
   description: ROUTER_ID
